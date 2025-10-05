@@ -1,0 +1,32 @@
+body {
+  background-color: #121212; /* Fondo oscuro */
+  color: #e0e0e0; /* Texto claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #ff6b6b; /* Tono cálido para el título */
+  text-align: center;
+  font-weight: 700;
+  margin-top: 30px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+#resultado {
+  font-size: 1.2em;
+  background: #1e1e1e; /* Caja más clara que el fondo */
+  color: #f1f1f1;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#resultado:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
